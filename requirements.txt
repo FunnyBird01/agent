@@ -1,0 +1,35 @@
+# ============================================================
+# 办公自动化智能 Agent - 依赖清单
+# ============================================================
+
+# --- LangGraph & LangChain (Agent 框架) ---
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+
+# --- DeepSeek API (OpenAI 兼容) ---
+openai>=1.50.0
+
+# --- Web 搜索 & 解析 ---
+duckduckgo-search>=6.0.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+requests>=2.31.0
+
+# --- 文档处理 ---
+python-docx>=1.0.0
+
+# --- 表格处理 ---
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# --- Web 服务 ---
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+
+# --- 前端 ---
+streamlit>=1.28.0
+
+# --- 配置 ---
+python-dotenv>=1.0.0
